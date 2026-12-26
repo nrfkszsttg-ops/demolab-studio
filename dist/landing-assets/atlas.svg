@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" rx="16" fill="#f3f5f7"/>
+<rect width="240" height="900" fill="#fff"/><path d="M240 0v900" stroke="#dfe4ea"/>
+<text x="37" y="56" font-family="Arial,sans-serif" font-size="29" font-weight="750" fill="#1a2433">atlas<tspan fill="#4169f5">.</tspan></text>
+<text x="38" y="127" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" fill="#7a8696">WORKSPACE</text>
+<rect x="20" y="147" width="201" height="51" rx="8" fill="#edf1ff"/>
+<g fill="none" stroke-width="2.1" stroke="#4169f5"><rect x="36" y="163" width="16" height="16" rx="3"/><path d="M44 163v16m-8-8h16"/></g>
+<text x="64" y="176" font-family="Arial,sans-serif" font-size="18" font-weight="650" fill="#4169f5">Overview</text>
+<g font-family="Arial,sans-serif" font-size="18" fill="#697689"><text x="65" y="236">Projects</text><text x="65" y="292">Activity</text><text x="65" y="348">Insights</text><text x="65" y="404">Settings</text></g>
+<g stroke="#8993a0" fill="none" stroke-width="2"><rect x="36" y="222" width="17" height="14" rx="2"/><path d="M36 224v-5h7l4 4M36 278h17m-9-5v10M36 345v-11m7 11v-17m8 17v-6"/><circle cx="44.5" cy="399" r="7"/><path d="M44.5 388v4m0 14v4m11-11h-4m-14 0h-4"/></g>
+<rect x="19" y="833" width="199" height="46" rx="8" fill="#f4f6fb"/><circle cx="45" cy="855" r="13" fill="#d9e3ff"/><text x="66" y="860" font-family="Arial,sans-serif" font-size="15" font-weight="650" fill="#35405a">Demo workspace</text>
+<rect x="241" y="0" width="1199" height="91" fill="#fff"/><path d="M241 91h1199" stroke="#e0e5eb"/>
+<text x="289" y="54" font-family="Arial,sans-serif" font-size="19" font-weight="650" fill="#233042">Overview</text>
+<rect x="1147" y="29" width="139" height="36" rx="8" fill="#f1f3f6"/><circle cx="1165" cy="46" r="6" fill="none" stroke="#8290a1" stroke-width="2"/><path d="m1170 51 5 5" stroke="#8290a1" stroke-width="2"/><text x="1180" y="52" font-family="Arial,sans-serif" font-size="13" fill="#8a94a2">Search</text>
+<rect x="1304" y="29" width="91" height="36" rx="8" fill="#4169f5"/><text x="1349" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="650" fill="#fff">New project</text>
+<text x="289" y="149" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#1a2433">Your workspace.</text>
+<text x="289" y="184" font-family="Arial,sans-serif" font-size="19" fill="#778394">A clearer view of your product and projects.</text>
+<g>
+<rect x="289" y="221" width="345" height="150" rx="14" fill="#fff" stroke="#e1e6eb"/>
+<rect x="652" y="221" width="345" height="150" rx="14" fill="#fff" stroke="#e1e6eb"/>
+<rect x="1015" y="221" width="380" height="150" rx="14" fill="#fff" stroke="#e1e6eb"/>
+<g font-family="Arial,sans-serif" font-size="16" fill="#788596"><text x="312" y="254">Active projects</text><text x="675" y="254">In progress</text><text x="1038" y="254">Ready for review</text></g>
+<g font-family="Arial,sans-serif" font-size="39" font-weight="700" fill="#172333"><text x="312" y="318">08</text><text x="675" y="318">04</text><text x="1038" y="318">03</text></g>
+<g fill="none" stroke-width="3"><path d="m476 330 20-16 20 8 20-25 20 8 22-24 29-19" stroke="#4169f5"/><path d="m838 331 18-21 20 8 20-27 21 13 24-19 25-2" stroke="#22a58a"/><path d="m1219 330 18-7 22-28 25 8 15-16 28 10 34-32" stroke="#4169f5"/></g>
+</g>
+<rect x="289" y="393" width="738" height="357" rx="14" fill="#fff" stroke="#e1e6eb"/>
+<text x="317" y="435" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#253244">Project activity</text><rect x="868" y="415" width="134" height="31" rx="7" fill="#f1f3f6"/><text x="935" y="436" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#768294">Last 7 days</text>
+<g stroke="#e8ecf1" stroke-width="1"><path d="M350 480h635M350 543h635M350 606h635M350 669h635"/></g>
+<path d="M350 669 350 630Q400 618 440 625T526 576T610 593T699 530T788 547T875 487T985 477V669Z" fill="#edf1ff"/>
+<path d="M350 630Q400 618 440 625T526 576T610 593T699 530T788 547T875 487T985 477" fill="none" stroke="#4169f5" stroke-width="4" stroke-linecap="round"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#7d8999"><text x="348" y="710">Mon</text><text x="450" y="710">Tue</text><text x="550" y="710">Wed</text><text x="650" y="710">Thu</text><text x="750" y="710">Fri</text><text x="850" y="710">Sat</text><text x="953" y="710">Sun</text></g>
+<rect x="1045" y="393" width="350" height="357" rx="14" fill="#fff" stroke="#e1e6eb"/>
+<text x="1071" y="435" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#253244">Recent projects</text>
+<g font-family="Arial,sans-serif" fill="#2c394b"><rect x="1070" y="468" width="52" height="48" rx="10" fill="#edf1ff"/><rect x="1084" y="480" width="24" height="25" rx="3" fill="#90a5fc"/><text x="1135" y="488" font-size="17" font-weight="650">Atlas dashboard</text><text x="1135" y="511" font-size="13" fill="#8793a3">Design</text><rect x="1070" y="538" width="52" height="48" rx="10" fill="#e1f4ef"/><circle cx="1096" cy="562" r="12" fill="#63b6a1"/><text x="1135" y="558" font-size="17" font-weight="650">Launch kit</text><text x="1135" y="581" font-size="13" fill="#8793a3">Marketing</text><rect x="1070" y="608" width="52" height="48" rx="10" fill="#eae7f4"/><path d="m1084 644 12-24 13 24z" fill="#b0a7d7"/><text x="1135" y="628" font-size="17" font-weight="650">Mobile app</text><text x="1135" y="651" font-size="13" fill="#8793a3">Product</text></g>
+<rect x="289" y="773" width="1106" height="96" rx="14" fill="#fff" stroke="#e1e6eb"/><text x="317" y="814" font-family="Arial,sans-serif" font-size="18" font-weight="650" fill="#263346">Your next milestone</text><text x="317" y="842" font-family="Arial,sans-serif" font-size="14" fill="#7e8a9a">Keep track of what matters most.</text>
+<rect x="1058" y="808" width="314" height="14" rx="7" fill="#edf1f7"/><rect x="1058" y="808" width="188" height="14" rx="7" fill="#4169f5"/>
+</svg>
