@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr" data-protected="true" data-auth-state="loading">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DemoLab — Votre produit, en mouvement.</title>
+<meta name="description" content="Un studio web pour transformer vos captures d'écran en démonstrations produit professionnelles.">
+<link rel="icon" href="landing-assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="landing.css">
+<meta name="referrer" content="no-referrer"><link rel="stylesheet" href="auth-gate.css"><style>#protectedContent[hidden]{display:none!important}html[data-protected="true"]:not([data-auth-state="granted"]) body>*:not(#authScreen){display:none!important}</style></head>
+<body><div id="authScreen" role="status" aria-live="polite"><img src="landing-assets/logo.svg" alt="" width="37" height="37"><b>Accès privé à DemoLab</b><p>Vérification de votre compte et de la session sécurisée…</p><span class="authSpinner" aria-hidden="true"></span><a href="login.html">Retour à la connexion</a></div><div id="protectedContent" hidden>
+<a class="skip" href="#main" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
+<header class="site-header">
+  <div class="nav-container">
+    <a class="wordmark" href="index.html" aria-label="DemoLab, accueil"><svg viewBox="0 0 36 36" width="31" height="31" aria-hidden="true"><rect width="36" height="36" fill="#4169F5" rx="8"/><path d="M8 16 21 9 M8 23 27 12 M16 27 28 20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>demolab<span>.</span></a>
+    <nav class="site-nav" aria-label="Navigation principale" id="site-nav">
+      <a href="#product" data-fr="Produit" data-en="Product">Produit</a>
+      <a href="templates.html" data-fr="Modèles" data-en="Templates">Modèles</a>
+      <a href="pricing.html" data-fr="Tarifs" data-en="Pricing">Tarifs</a>
+      <a href="#resources" data-fr="Ressources" data-en="Resources">Ressources</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-switch" id="lang-switch" type="button" aria-label="English / Français"><span id="lang-value">FR</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
+      <a class="nav-login" href="account.html" data-fr="Mon compte" data-en="My account">Mon compte</a>
+      <a class="button button-dark nav-cta" href="editor.html" data-fr="Commencer gratuitement" data-en="Start for free">Commencer gratuitement</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="hero-kicker"><span class="kicker-line"></span><span data-fr="LE STUDIO VIDÉO DES PRODUITS NUMÉRIQUES" data-en="THE VIDEO STUDIO FOR DIGITAL PRODUCTS">LE STUDIO VIDÉO DES PRODUITS NUMÉRIQUES</span><span class="kicker-line"></span></div>
+      <h1 data-fr="Votre produit, en mouvement." data-en="Your product, in motion.">Votre produit,<br class="hero-break"> en mouvement.</h1>
+      <p data-fr="Transformez vos captures d’écran en vidéos de présentation professionnelles, directement depuis votre navigateur." data-en="Turn your screenshots into professional product videos, right from your browser.">Transformez vos captures d’écran en vidéos de présentation professionnelles, directement depuis votre navigateur.</p>
+      <div class="hero-actions">
+        <a class="button button-blue" href="editor.html" data-fr="Créer une vidéo" data-en="Create a video">Créer une vidéo</a>
+        <a class="button button-quiet" href="#demo-stage"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m11 8 6 4-6 4Z" fill="currentColor" stroke="none"/></svg><span data-fr="Voir la démonstration" data-en="Watch the demo">Voir la démonstration</span></a>
+      </div>
+      <p class="hero-note" data-fr="Aucune installation · Aperçu interactif · Pas de paiement" data-en="No installation · Interactive preview · No payment">Aucune installation · Aperçu interactif · Pas de paiement</p>
+    </div>
+  </section>
+  <section class="demo-section" id="product" aria-labelledby="demo-heading">
+    <div class="demo-journey" id="demo-stage">
+      <div class="demo-sticky">
+        <div class="demo-shell">
+          <div class="demo-toolbar">
+            <div class="demo-window"><i></i><i></i><i></i></div>
+            <div class="demo-project"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="5" width="14" height="11" rx="2"/><path d="M3 8h14M6 6.5h1"/></svg><span>Atlas — Product Launch</span></div>
+            <span class="demo-status" id="render-status">APERÇU 3D</span>
+          </div>
+          <div class="render-area" id="render-area" tabindex="0" aria-label="Démonstration 3D interactive, utiliser les flèches pour changer de scène">
+            <div id="fallback" class="render-fallback">
+              <div class="fallback-device">
+                <div class="fallback-screen">
+                  <img src="landing-assets/atlas.svg" alt="Exemple de tableau de bord Atlas">
+                </div>
+                <div class="fallback-base"></div>
+              </div>
+            </div>
+            <canvas id="studio-canvas" hidden aria-hidden="true"></canvas>
+            <div class="render-meta">
+              <span><i></i><span data-fr="DÉMONSTRATION DU PRODUIT" data-en="PRODUCT DEMO">DÉMONSTRATION DU PRODUIT</span></span>
+              <span id="view-meta">1 / 7</span>
+            </div>
+            <div class="stage-label"><p id="stage-caption">Le point de départ.</p><span id="stage-subtitle">Une interface, prête à prendre vie.</span></div>
+          </div>
+          <div class="demo-controller">
+            <div class="scene-controls">
+              <button id="prev-scene" type="button" title="Scène précédente" aria-label="Scène précédente"><svg viewBox="0 0 24 24"><path d="m14 7-5 5 5 5"/></svg></button>
+              <span id="scene-index">01 / 07</span>
+              <button id="next-scene" type="button" title="Scène suivante" aria-label="Scène suivante"><svg viewBox="0 0 24 24"><path d="m10 7 5 5-5 5"/></svg></button>
+            </div>
+            <div class="scene-progress" id="scene-progress" aria-label="Étapes de la démonstration"></div>
+            <button type="button" class="motion-button" id="motion-toggle" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg><span data-fr="Lire" data-en="Play">Lire</span></button>
+          </div>
+        </div>
+        <div class="demo-foot"><span data-fr="Démonstration interactive originale · Rendu dans le navigateur" data-en="Original interactive demo · Rendered in your browser">Démonstration interactive originale · Rendu dans le navigateur</span><a href="editor.html" data-fr="Ouvrir le studio" data-en="Open the studio">Ouvrir le studio</a></div>
+      </div>
+      <div class="chapter-rail">
+        <div class="chapter-heading">
+          <h2 id="demo-heading" data-fr="Du statique au cinématographique." data-en="From still to cinematic.">Du statique au cinématographique.</h2>
+          <p data-fr="Défilez pour découvrir comment une interface devient une présentation." data-en="Scroll to see how an interface becomes a presentation.">Défilez pour découvrir comment une interface devient une présentation.</p>
+        </div>
+        <article class="chapter active" data-step="0"><span class="chapter-num">01</span><h3 data-fr="Une capture suffit." data-en="Start with a screenshot.">Une capture suffit.</h3><p data-fr="Importez votre interface et conservez l’essentiel : votre produit." data-en="Import your interface and keep the focus on your product.">Importez votre interface et conservez l’essentiel : votre produit.</p></article>
+        <article class="chapter" data-step="1"><span class="chapter-num">02</span><h3 data-fr="Un nouveau point de vue." data-en="A new perspective.">Un nouveau point de vue.</h3><p data-fr="L’angle de caméra révèle le relief, les bords et la profondeur." data-en="The camera angle reveals depth, edges and dimension.">L’angle de caméra révèle le relief, les bords et la profondeur.</p></article>
+        <article class="chapter" data-step="2"><span class="chapter-num">03</span><h3 data-fr="Chaque détail compte." data-en="Every detail matters.">Chaque détail compte.</h3><p data-fr="Une composition éclatée guide naturellement le regard." data-en="An exploded composition naturally guides the eye.">Une composition éclatée guide naturellement le regard.</p></article>
+        <article class="chapter" data-step="3"><span class="chapter-num">04</span><h3 data-fr="Du matériau à l’écran." data-en="From material to screen.">Du matériau à l’écran.</h3><p data-fr="Aluminium, verre et lumière douce mettent en valeur le produit." data-en="Aluminium, glass and soft light showcase the product.">Aluminium, verre et lumière douce mettent en valeur le produit.</p></article>
+        <article class="chapter" data-step="4"><span class="chapter-num">05</span><h3 data-fr="Rapprochez le regard." data-en="Bring the viewer closer.">Rapprochez le regard.</h3><p data-fr="Un travelling progressif révèle les informations importantes." data-en="A gradual camera move reveals the information that matters.">Un travelling progressif révèle les informations importantes.</p></article>
+        <article class="chapter" data-step="5"><span class="chapter-num">06</span><h3 data-fr="À chaque canal, son format." data-en="A format for every channel.">À chaque canal, son format.</h3><p data-fr="Déclinez une composition en paysage, portrait ou carré." data-en="Adapt a composition to landscape, portrait or square.">Déclinez une composition en paysage, portrait ou carré.</p></article>
+        <article class="chapter" data-step="6"><span class="chapter-num">07</span><h3 data-fr="À vous de jouer." data-en="Your turn to create.">À vous de jouer.</h3><p data-fr="Ouvrez DemoLab pour créer et prévisualiser votre première vidéo." data-en="Open DemoLab to create and preview your first video.">Ouvrez DemoLab pour créer et prévisualiser votre première vidéo.</p><a class="chapter-link" href="editor.html" data-fr="Ouvrir le studio" data-en="Open the studio">Ouvrir le studio</a></article>
+      </div>
+    </div>
+  </section>
+  <section class="comparison-section" aria-labelledby="comparison-heading">
+    <div class="section-inner">
+      <div class="section-intro">
+        <div><p class="overline" data-fr="AVANT / APRÈS" data-en="BEFORE / AFTER">AVANT / APRÈS</p><h2 id="comparison-heading" data-fr="La même interface. Une autre impression." data-en="Same interface. A different impression.">La même interface.<br>Une autre impression.</h2></div>
+        <p data-fr="Faites glisser le séparateur. À gauche, la capture brute. À droite, la composition mise en scène dans un environnement de studio." data-en="Drag the divider. On the left, the raw screenshot. On the right, a composition staged in a studio environment.">Faites glisser le séparateur. À gauche, la capture brute. À droite, la composition mise en scène dans un environnement de studio.</p>
+      </div>
+      <div class="compare" id="compare">
+        <div class="compare-before"><div class="comparison-art"><img src="landing-assets/atlas.svg" alt="Capture d'écran Atlas, exemple de démonstration"></div></div>
+        <div class="compare-after"><div class="comparison-device"><div class="comp-frame"><img src="landing-assets/atlas.svg" alt=""></div><div class="comp-base"></div></div><div class="compare-copy"><b>Atlas.</b><span data-fr="Conçu pour aller plus loin." data-en="Built to go further.">Conçu pour aller plus loin.</span></div></div>
+        <div class="compare-tags"><span data-fr="Capture originale" data-en="Original screenshot">Capture originale</span><span data-fr="Présentation DemoLab" data-en="DemoLab presentation">Présentation DemoLab</span></div>
+        <div id="compare-line" class="compare-line"><span><svg viewBox="0 0 24 24"><path d="m9 7-5 5 5 5m6-10 5 5-5 5"/></svg></span></div>
+        <input type="range" min="0" max="100" value="50" id="compare-range" aria-label="Comparer avant et après">
+      </div>
+      <div class="compare-bottom"><span data-fr="Déplacez le curseur pour comparer" data-en="Drag the slider to compare">Déplacez le curseur pour comparer</span><span id="compare-percent">50 %</span></div>
+    </div>
+  </section>
+  <section class="workflow-section" aria-labelledby="workflow-heading">
+    <div class="section-inner workflow">
+      <div class="workflow-copy">
+        <p class="overline" data-fr="L’ATELIER" data-en="THE WORKSPACE">L’ATELIER</p>
+        <h2 id="workflow-heading" data-fr="Un studio. Pas une usine à effets." data-en="A studio. Not an effects factory.">Un studio.<br>Pas une usine à effets.</h2>
+        <p data-fr="D’un côté, vos médias et vos scènes. De l’autre, des réglages précis. Au centre, la présentation qui prend forme." data-en="Media and scenes on one side. Precise controls on the other. In the middle, your presentation takes shape.">D’un côté, vos médias et vos scènes. De l’autre, des réglages précis. Au centre, la présentation qui prend forme.</p>
+        <a href="editor.html" class="button button-blue" data-fr="Essayer l’éditeur" data-en="Try the editor">Essayer l’éditeur</a>
+      </div>
+      <div class="workflow-preview">
+        <div class="workflow-top"><span><i></i> Atlas — Product Launch</span><span data-fr="APERÇU" data-en="PREVIEW">APERÇU</span></div>
+        <div class="workflow-grid">
+          <div class="workflow-left"><b data-fr="SCÈNES" data-en="SCENES">SCÈNES</b><div class="workflow-thumb active"><i></i><span>01</span></div><div class="workflow-thumb"><i></i><span>02</span></div><div class="workflow-thumb"><i></i><span>03</span></div></div>
+          <div class="workflow-canvas" id="workflow-canvas"><img src="landing-assets/atlas.svg" alt="Aperçu de composition Atlas"><span>Atlas — 01</span></div>
+          <div class="workflow-right"><b data-fr="PROPRIÉTÉS" data-en="PROPERTIES">PROPRIÉTÉS</b><span data-fr="Perspective" data-en="Perspective">Perspective</span><input type="range" id="workflow-rotate" min="-22" max="22" value="-8" aria-label="Perspective de la prévisualisation"><span data-fr="Échelle" data-en="Scale">Échelle</span><input type="range" id="workflow-scale" min="65" max="110" value="88" aria-label="Échelle de la prévisualisation"><span data-fr="Arrière-plan" data-en="Background">Arrière-plan</span><div class="workflow-colors"><button data-background="#d8dce2" style="--color:#d8dce2" type="button" title="Aluminium"></button><button data-background="#202023" style="--color:#202023" type="button" title="Graphite"></button><button data-background="#4169f5" style="--color:#4169f5" type="button" title="Bleu"></button></div></div>
+        </div>
+        <div class="workflow-timeline"><div class="workflow-play"><svg viewBox="0 0 20 20"><path d="m7 4 9 6-9 6z" fill="currentColor" stroke="none"/></svg><span>00:00 / 00:18</span></div><div class="workflow-clips"><span></span><span></span><span></span><i></i></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="formats-section" id="resources">
+    <div class="section-inner">
+      <div class="section-intro">
+        <div><p class="overline" data-fr="UN PRODUIT. TROIS FORMATS." data-en="ONE PRODUCT. THREE FORMATS.">UN PRODUIT. TROIS FORMATS.</p><h2 data-fr="Votre message, partout." data-en="Your message, everywhere.">Votre message, partout.</h2></div>
+        <p data-fr="Une démonstration pour votre site, une version verticale pour les réseaux et une composition carrée pour vos campagnes." data-en="A demo for your website, a vertical version for social media, and a square composition for your campaigns.">Une démonstration pour votre site, une version verticale pour les réseaux et une composition carrée pour vos campagnes.</p>
+      </div>
+      <div class="format-exhibit">
+        <button class="format-card format-wide" data-format="16:9" type="button"><div class="format-surface"><img src="landing-assets/atlas.svg" alt=""></div><div class="format-caption"><b>16:9</b><span data-fr="Site & présentation" data-en="Website & presentation">Site & présentation</span></div></button>
+        <button class="format-card format-vertical" data-format="9:16" type="button"><div class="format-surface"><img src="landing-assets/atlas.svg" alt=""></div><div class="format-caption"><b>9:16</b><span>Shorts / Reels</span></div></button>
+        <button class="format-card format-square" data-format="1:1" type="button"><div class="format-surface"><img src="landing-assets/atlas.svg" alt=""></div><div class="format-caption"><b>1:1</b><span data-fr="Réseaux sociaux" data-en="Social feeds">Réseaux sociaux</span></div></button>
+      </div>
+      <div class="format-action"><a class="button button-dark" href="templates.html" data-fr="Explorer les modèles" data-en="Explore templates">Explorer les modèles</a><a class="plain-link" href="pricing.html" data-fr="Découvrir les offres" data-en="Explore plans">Découvrir les offres</a></div>
+    </div>
+  </section>
+  <section class="final-call">
+    <div><p class="overline" data-fr="PREMIER APERÇU GRATUIT" data-en="FIRST PREVIEW FREE">PREMIER APERÇU GRATUIT</p><h2 data-fr="Faites bouger votre prochaine idée." data-en="Put your next idea in motion.">Faites bouger votre prochaine idée.</h2><p data-fr="Importez une capture, choisissez une composition et prévisualisez votre création dans votre navigateur." data-en="Import a screenshot, choose a composition and preview your creation in your browser.">Importez une capture, choisissez une composition et prévisualisez votre création dans votre navigateur.</p><a href="editor.html" class="button button-blue" data-fr="Créer mon premier projet" data-en="Create my first project">Créer mon premier projet</a></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a class="wordmark footer-brand" href="index.html" aria-label="DemoLab"><svg viewBox="0 0 36 36" width="26" height="26" aria-hidden="true"><rect width="36" height="36" fill="#4169F5" rx="8"/><path d="M8 16 21 9 M8 23 27 12 M16 27 28 20" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>demolab<span>.</span></a>
+    <p data-fr="Prototype privé · Projets sauvegardés localement. Export vidéo HD disponible · paiements en préparation." data-en="Private prototype · Projects saved locally. HD video export available · payments in development.">Prototype privé · Projets sauvegardés localement. Export vidéo HD disponible · paiements en préparation.</p>
+    <div><a href="dashboard.html" data-fr="Mes projets" data-en="My projects">Mes projets</a><a href="pricing.html" data-fr="Tarifs" data-en="Pricing">Tarifs</a></div>
+  </div>
+</footer>
+
+</div><script src="cloud-config.js"></script><script src="supabase-client.js"></script><script src="cloud.js"></script><script src="bootstrap.js"></script></body>
+</html>

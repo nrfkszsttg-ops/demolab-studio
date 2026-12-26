@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Créer un compte — DemoLab</title><meta name="description" content="Créez un compte DemoLab vérifié par e-mail pour organiser vos projets.">
+<link rel="icon" href="landing-assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="account.css">
+</head>
+<body data-page="signup">
+<a class="skip" href="#account" id="skip">Aller au formulaire</a>
+<header class="auth-header">
+  <a class="brand" id="authBrand" href="login.html" aria-label="DemoLab"><img src="landing-assets/logo.svg" width="32" height="32" alt=""><b>demolab<span>.</span></b></a>
+  <div class="auth-head-actions">
+    <button class="lang" id="lang" type="button" aria-label="Change language">EN</button>
+    <a class="head-link" id="headLink" href="login.html">Se connecter</a>
+  </div>
+</header>
+<main class="auth-layout">
+  <section class="story" aria-labelledby="story-title">
+    <div class="story-content">
+      <a href="login.html" class="back-link" id="backHome"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 7-5 5 5 5M9 12h10"/></svg><span>Retour à la connexion</span></a>
+      <p class="overline" id="overline">CRÉEZ VOTRE ESPACE</p>
+      <h2 id="story-title">Vos idées prennent forme.</h2>
+      <p id="subtitle">Un espace calme et professionnel pour créer, animer et présenter vos produits.</p>
+    </div>
+    <figure class="product-preview" aria-label="Exemple de composition DemoLab">
+      <div class="preview-toolbar"><span class="window-dots"><i></i><i></i><i></i></span><b>Atlas — Product Launch</b><span id="previewLabel">APERÇU</span></div>
+      <div class="preview-body">
+        <aside class="preview-sidebar"><span class="preview-sidebar-title" id="previewScenes">SCÈNES</span><div class="preview-mini active"><img src="landing-assets/atlas.svg" alt=""><span>01</span></div><div class="preview-mini"><img src="landing-assets/atlas.svg" alt=""><span>02</span></div><div class="preview-mini"><img src="landing-assets/atlas.svg" alt=""><span>03</span></div></aside>
+        <div class="product-canvas"><div class="device"><div class="device-screen"><img src="landing-assets/atlas.svg" alt="Exemple d'interface Atlas"></div><div class="device-base"></div></div><div class="composition-label"><b>Atlas.</b><span>Product launch</span></div></div>
+      </div>
+      <div class="preview-timeline"><div class="timeline-label"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7Z" fill="currentColor" stroke="none"/></svg>00:00 / 00:18</div><div class="preview-clips"><span></span><span></span><span></span><i></i></div></div>
+      <figcaption class="sr-only" id="figcaption">Illustration originale de l’expérience de montage DemoLab.</figcaption>
+    </figure>
+    <div class="story-footer"><div class="story-point"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V6l8-3 8 3v4c0 5-3 9-8 12-5-3-8-7-8-12Z"/><path d="m9 12 2 2 4-5"/></svg><span id="b1">Compte vérifié</span></div><div class="story-point"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3"/></svg><span id="b2">Stockage privé</span></div><div class="story-point"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 9h18M7 15h3"/></svg><span id="b3">Aucun paiement actif</span></div></div>
+  </section>
+  <section class="form-area" aria-label="Authentification">
+    <div class="form-inner" id="account" tabindex="-1"><div class="loading" role="status"><span></span><p id="initial">Chargement…</p></div></div>
+    <div class="privacy-note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg><p id="footnote">Préversion privée. Les e-mails de confirmation sont actuellement limités aux membres du projet de test.</p></div>
+  </section>
+</main>
+<footer class="auth-footer"><span>DEMO<span class="accent">LAB</span> <span id="privatePreview">· Prototype privé</span></span><span id="foot">Les médias ne sont pas envoyés sans action explicite.</span></footer>
+<script src="cloud-config.js"></script><script src="supabase-client.js"></script><script src="cloud.js"></script><script src="account.js"></script>
+</body></html>

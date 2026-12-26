@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr" data-protected="true" data-auth-state="loading"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DemoLab — Studio</title><meta name="description" content="Transformez vos captures en démonstrations animées. Prototype privé."><link rel="icon" href="landing-assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="ai-v4.css"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="auth-gate.css"><style>#protectedContent[hidden]{display:none!important}html[data-protected="true"]:not([data-auth-state="granted"]) body>*:not(#authScreen){display:none!important}</style></head>
+<body><div id="authScreen" role="status" aria-live="polite"><img src="landing-assets/logo.svg" alt="" width="37" height="37"><b>Accès privé à DemoLab</b><p>Vérification de votre compte et de la session sécurisée…</p><span class="authSpinner" aria-hidden="true"></span><a href="login.html">Retour à la connexion</a></div><div id="protectedContent" hidden>
+<div class="app">
+<header class="topbar">
+  <button class="brand" id="homeButton" title="Bibliothèque de projets"><img class="editor-logo" src="landing-assets/logo.svg" alt="" width="31" height="31"><b>demo<span>lab</span></b><small>STUDIO</small></button>
+  <div class="top-divider"></div>
+  <div class="project-title"><button class="icon-btn" id="projectMenu" title="Projets" data-icon="folder"></button><input id="projectName" aria-label="Nom du projet" value="Nouveau projet"><span class="local-status"><i></i> Enregistré localement</span></div>
+  <div class="top-actions"><span class="stage-pill">Studio local</span><button class="secondary" id="helpBtn" data-icon="help">Aide</button><button class="primary" id="exportBtn" data-icon="download">Exporter <span class="sub-arrow">▾</span></button></div>
+</header>
+<div class="workspace">
+<aside class="left">
+ <nav class="tabs" aria-label="Panneau d'outils">
+  <button class="tab active" data-tab="scenes" data-icon="layers">Scènes</button><button class="tab" data-tab="media" data-icon="image">Médias</button><button class="tab" data-tab="templates" data-icon="grid">Modèles</button>
+ </nav>
+ <div id="leftContent" class="left-content"></div>
+ <div class="left-footer"><span class="mini-mark">◈</span><div><b>Ton espace de création</b><span>Projet privé · données sur cet appareil</span></div></div>
+</aside>
+<main class="main">
+ <div class="preview-toolbar"><div><span class="eyebrow">APERÇU DU PROJET</span><span id="previewScene" class="preview-scene"></span></div><div class="preview-controls"><button class="tool" id="formatButton" data-icon="ratio" title="Changer le format"></button><select id="format" aria-label="Format vidéo"><option value="16:9">16:9 · Paysage</option><option value="9:16">9:16 · Vertical</option><option value="1:1">1:1 · Carré</option></select><button class="icon-btn" id="fullscreen" title="Plein écran" data-icon="expand"></button></div></div>
+ <div class="stage" id="stage"><div class="canvas-wrap" id="canvasWrap"><canvas id="canvas" width="1600" height="900" aria-label="Aperçu de la vidéo"></canvas></div><div class="canvas-caption"><span><i></i> APERÇU EN DIRECT</span><span id="canvasSize">1920 × 1080</span></div></div>
+ <div class="transport"><div class="transport-left"><button class="icon-btn" id="rewind" data-icon="skipback" title="Revenir au début"></button><button class="play" id="play" data-icon="play" aria-label="Lire"></button><button class="icon-btn" id="nextScene" data-icon="skip" title="Scène suivante"></button><span class="time" id="time">00:00 <span>/ 00:18</span></span></div><div class="transport-right"><button class="icon-btn" id="loop" data-icon="repeat" title="Lecture en boucle" aria-pressed="false"></button><span class="small-tag">Lecture locale</span></div></div>
+ <div class="timeline"><div class="timeline-head"><div class="timeline-name"><span data-icon="film"></span><b>Chronologie</b><span class="muted" id="durationLabel"></span></div><div class="timeline-tools"><button class="icon-btn timeline-trash" id="timelineTrash" data-icon="trash" title="Corbeille du montage" aria-label="Corbeille du montage"></button><button class="icon-btn" id="timelineSwap" data-icon="swap" title="Échanger" aria-label="Échanger"></button><button class="icon-btn" id="minusZoom" title="Réduire le zoom" data-icon="minus"></button><input id="timelineZoom" aria-label="Zoom chronologie" type="range" min="0.7" max="2" step=".1" value="1"><button class="icon-btn" id="plusZoom" title="Augmenter le zoom" data-icon="plus"></button><button class="secondary compact" id="addTimeline" data-icon="plus">Scène</button></div></div>
+ <div id="timelineScroll" class="timeline-scroll"><div class="timeline-inner" id="timelineInner"><div class="ruler" id="ruler"></div><div class="track-row"><div class="track-label"><span data-icon="film"></span> Vidéo</div><div class="track" id="videoTrack"></div></div><div class="track-row audio-row"><div class="track-label"><span data-icon="text"></span> Texte</div><div class="text-track" id="textTrack"></div></div><div id="playhead" class="playhead"><i></i></div></div></div>
+ </div>
+</main>
+<aside class="right">
+ <div class="inspector-head"><span class="eyebrow">PROPRIÉTÉS</span><h2 id="inspectorTitle">Scène 01</h2><span id="inspectorSubtitle" class="muted">Personnalisez votre composition.</span></div>
+ <div class="property-tabs"><button class="prop-tab active" data-panel="design">Design</button><button class="prop-tab" data-panel="animation">Animation</button></div>
+ <div id="inspector" class="inspector"></div>
+ <div class="inspector-footer"><span class="badge-dot"></span> Modifications visibles en temps réel</div>
+</aside>
+</div>
+<footer class="bottom"><span>DEMO<span class="accent">LAB</span> © Studio privé</span><span>Export HD local · 4K à venir</span><span class="bottom-key">ESPACE <span>Lecture / pause</span></span></footer>
+</div>
+<input type="file" id="fileInput" accept="image/*,video/mp4,video/webm,video/quicktime,.mp4,.webm,.mov" multiple hidden>
+<dialog id="modal"><div class="modal-box"><button id="modalClose" class="icon-btn close" data-icon="x" aria-label="Fermer"></button><div id="modalContent"></div></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+</div><script src="cloud-config.js"></script><script src="supabase-client.js"></script><script src="cloud.js"></script><script src="bootstrap.js"></script></body></html>
