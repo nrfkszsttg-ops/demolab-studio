@@ -1,0 +1,13 @@
+# Runtime, modèles locaux et secrets
+/local-ai/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.gguf
+*.part
+*.log
+.DS_Store
+Thumbs.db
